@@ -1,1 +1,1 @@
-# simonmai2bc.github.io
+Hi. I'm Simon. I like fire trucks and moster trucks.
